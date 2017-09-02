@@ -10,6 +10,8 @@ A spike is basically a task that does not require coding. It usually involves re
 
 When you are working on an issue, you should have a single branch for that issue. You should create the branch off of master, not off of a child branch. This ensures that when you begin an issue you are working with a stable version of the project.
 
+There should be a branch naming convention, so that branches can easily be connected to issues.
+
 # Project Boards
 
 Project boards should have 5 columns:
